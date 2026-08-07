@@ -1,0 +1,3 @@
+- run=probe
+- results_dir=.research/results
+- mode=sanity

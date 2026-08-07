@@ -1,0 +1,13 @@
+run: probe
+results_dir: .research/results
+mode: sanity
+shared:
+  account_dir: /data1/rkp00041
+  ost_bin: /data1/rkp00041/.local/envs/ost/bin/ost
+  ost_python: /data1/rkp00041/.local/envs/ost/bin/python
+  plinder_dir: /data1/rkp00041/plinder_lddt_pli_improvement
+  plinder_test_dir: /data1/rkp00041/plinder_lddt_pli_improvement/data/test
+scoring:
+  lddt_pli_radius: 6.0
+  timeout_sec: 600
+  n_systems: 3

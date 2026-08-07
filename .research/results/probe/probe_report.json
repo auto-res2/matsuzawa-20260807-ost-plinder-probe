@@ -1,0 +1,65 @@
+{
+  "run_id": "probe",
+  "environment": {
+    "arch": "x86_64",
+    "python": "3.12.10",
+    "cwd": "/tmp/claude-1000/-workspaces-airas/3e7b1fba-00e7-4b3e-b899-61e58c38a5d2/scratchpad/probe",
+    "in_apptainer": false,
+    "apptainer_container": null,
+    "slurm_job_id": null,
+    "slurm_node": null,
+    "os_release": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"",
+    "ldd_version": [
+      "ldd (Ubuntu GLIBC 2.35-0ubuntu3.13) 2.35"
+    ]
+  },
+  "mounts": {
+    "all_mount_count": 39,
+    "data1_mounts": [],
+    "lustre_mounts": [],
+    "apptainer_bind_env": null,
+    "path_walk": [
+      {
+        "path": "/data1",
+        "exists": false
+      },
+      {
+        "path": "/data1/rkp00041",
+        "exists": false
+      }
+    ]
+  },
+  "ost_binary": {
+    "path_facts": {
+      "path": "/data1/rkp00041/.local/envs/ost/bin/ost",
+      "exists": false
+    },
+    "verdict": "absent"
+  },
+  "ost_python": {
+    "path_facts": {
+      "path": "/data1/rkp00041/.local/envs/ost/bin/python",
+      "exists": false
+    },
+    "verdict": "absent"
+  },
+  "plinder_data": {
+    "plinder_dir": {
+      "path": "/data1/rkp00041/plinder_lddt_pli_improvement",
+      "exists": false
+    },
+    "test_dir": {
+      "path": "/data1/rkp00041/plinder_lddt_pli_improvement/data/test",
+      "exists": false
+    },
+    "verdict": "unreadable"
+  },
+  "writability": {
+    "job_dir_writable": true,
+    "account_dir_writable": false
+  },
+  "scoring": {
+    "attempted": false,
+    "systems": []
+  }
+}
